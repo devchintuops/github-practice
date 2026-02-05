@@ -1,0 +1,6 @@
+---
+- name: "Play-1"
+  hosts: all
+  become: true
+  tasks:
+    - name: "Task-1: Demo task"
