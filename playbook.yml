@@ -4,3 +4,12 @@
   become: true
   tasks:
     - name: "Task-1: Demo task"
+      file:
+        path: /root/demo
+        state: directory
+
+    - name: "Task-2: Create user"
+      user:
+        name: avc
+        state: present
+
